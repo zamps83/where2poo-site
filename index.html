@@ -10,13 +10,21 @@
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     background: #4bd03c url("assets/background.webp") center / cover no-repeat;
+    background-attachment: scroll;
     color: #0d484c;
     min-height: 100vh;
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
     text-align: center;
     padding: 2rem 1rem;
+  }
+  .wrap {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.4rem;
   }
   .card {
     background: rgba(255, 255, 255, 0.9);
@@ -27,6 +35,7 @@
     padding: 2.4rem 1.8rem 1.8rem;
     width: min(440px, 94vw);
   }
+  .card.secondary { padding: 1.8rem 1.6rem; }
   .mascot {
     width: min(190px, 48vw);
     height: auto;
@@ -35,6 +44,7 @@
     margin-bottom: 1.4rem;
   }
   h1 { font-size: clamp(2.2rem, 6.5vw, 3rem); letter-spacing: -0.02em; }
+  h2 { font-size: 1.3rem; margin-bottom: 0.9rem; }
   .tagline {
     font-size: clamp(1rem, 3.3vw, 1.2rem);
     margin: 0.6rem auto 0;
@@ -56,6 +66,34 @@
     transform: translateY(-2px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
   }
+  .grow p {
+    font-size: 0.98rem;
+    line-height: 1.5;
+    max-width: 38ch;
+    margin: 0 auto 0.9rem;
+  }
+  .grow a { color: #0d484c; font-weight: 700; }
+  .cities-title { font-size: 1.05rem; margin: 1.1rem 0 0.7rem; }
+  .cities {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.45rem;
+  }
+  .city {
+    background: rgba(13, 72, 76, 0.1);
+    border: 1.5px solid rgba(13, 72, 76, 0.25);
+    color: #0d484c;
+    font-weight: 600;
+    font-size: 0.88rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+  }
+  .cities-note {
+    font-size: 0.82rem;
+    opacity: 0.8;
+    margin-top: 0.8rem;
+  }
   footer {
     margin-top: 1.8rem;
     font-size: 0.85rem;
@@ -66,15 +104,36 @@
 </style>
 </head>
 <body>
-  <main class="card">
-    <img class="mascot" src="assets/mascot.png" alt="where2poo mascot — a cheerful cartoon toilet giving a peace sign">
-    <h1>where2poo</h1>
-    <p class="tagline">Find the best bathroom nearby — not just the closest.</p>
-    <a class="download" href="https://apps.apple.com/app/where2poo/id6848367918">🚽 Download on the App&nbsp;Store</a>
+  <div class="wrap">
+
+    <main class="card">
+      <img class="mascot" src="assets/mascot.png" alt="where2poo mascot — a cheerful cartoon toilet giving a peace sign">
+      <h1>where2poo</h1>
+      <p class="tagline">Find the best bathroom nearby — not just the closest.</p>
+      <a class="download" href="https://apps.apple.com/app/where2poo/id6848367918">🚽 Download on the App&nbsp;Store</a>
+    </main>
+
+    <section class="card secondary grow">
+      <h2>Help where2poo grow</h2>
+      <p>💡 <strong>Got a feature idea?</strong> If there's something you wish the app did, <a href="mailto:maracas_azure.3o@icloud.com">message me</a> — I read everything, and the best ideas get built.</p>
+      <p>📍 <strong>Want bathrooms in your city?</strong> The map grows one city at a time. <a href="mailto:maracas_azure.3o@icloud.com">Send me your city</a> and I'll load it up with bathrooms so your area is ready to rate.</p>
+
+      <h3 class="cities-title">🚽 Pre-loaded with bathrooms in:</h3>
+      <div class="cities">
+        <!-- TO ADD A CITY: copy one of the lines below and edit the name -->
+        <span class="city">Baltimore, MD</span>
+        <span class="city">San Francisco Bay Area</span>
+        <span class="city">New York City</span>
+        <span class="city">Charleston &amp; Summerville, SC</span>
+      </div>
+      <p class="cities-note">The app works everywhere in the U.S. — these are the areas with bathrooms already on the map, and the list keeps growing.</p>
+    </section>
+
     <footer>
       <p><a href="/privacy/">Privacy Policy</a> &nbsp;·&nbsp; <a href="mailto:maracas_azure.3o@icloud.com">Contact</a></p>
       <p>© 2026 where2poo</p>
     </footer>
-  </main>
+
+  </div>
 </body>
 </html>
