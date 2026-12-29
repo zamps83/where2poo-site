@@ -51,7 +51,7 @@
 <ul>
   <li><strong>No sign-up.</strong> You never enter an email or password. A username is optional.</li>
   <li><strong>Your location</strong> is used to find bathrooms near you &mdash; not to track you.</li>
-  <li><strong>What you post is public.</strong> Bathroom pins, ratings, comments, and your username (if you choose one) are visible to all users.</li>
+  <li><strong>What you post is public.</strong> Bathroom pins, ratings, comments, and your username and avatar (if you choose them) are visible to all users.</li>
   <li><strong>You can delete your profile</strong> at any time, right in the app.</li>
   <li><strong>No ads, no analytics trackers, no sale of data.</strong> The app contains no advertising or third-party analytics SDKs.</li>
 </ul>
@@ -61,8 +61,8 @@
 <h3>Anonymous identity</h3>
 <p>On first launch, the app creates a random anonymous ID for your device (via Supabase anonymous sign-in). It contains no personal details &mdash; no email, phone number, or password. Its job is to link your contributions together, so you can edit your own review later, see your own totals on your profile, and so community moderation works.</p>
 
-<h3>Username (optional)</h3>
-<p>You can choose a username. If you do, it&rsquo;s <strong>shown publicly on all of your reviews, including ones you wrote before choosing it</strong>. We store your current username, your most recent one, and how many times you&rsquo;ve changed it. You can go back to &ldquo;Anonymous&rdquo; at any time. Please don&rsquo;t use your real name if you&rsquo;d like to stay anonymous.</p>
+<h3>Username and avatar (optional)</h3>
+<p>You can choose a username. If you do, it&rsquo;s <strong>shown publicly on all of your reviews, including ones you wrote before choosing it</strong>. We store your current username, your most recent one, and how many times you&rsquo;ve changed it. You can go back to &ldquo;Anonymous&rdquo; at any time. You can also pick an avatar from the ones in the app, which is shown publicly on your reviews in the same way. Please don&rsquo;t use your real name if you&rsquo;d like to stay anonymous.</p>
 
 <h3>Location</h3>
 <p>With your permission, the app reads your device&rsquo;s location to center the map and ask our server one question: <em>&ldquo;which bathrooms are near these coordinates?&rdquo;</em> Your coordinates are used to answer that query and are <strong>not stored</strong> in our database. We keep no history of where you&rsquo;ve been. While the app is open, it keeps your position up to date so distances stay right.</p>
@@ -84,7 +84,7 @@
 <ul>
   <li>To show you nearby bathrooms and their community ratings.</li>
   <li>To let you add places, rate them, answer questions about them, and edit your own review.</li>
-  <li>To show you your own totals, such as how many bathrooms you&rsquo;ve rated.</li>
+  <li>To show you your own totals, such as how many bathrooms you&rsquo;ve rated, and your level and badges, which are worked out from what you&rsquo;ve contributed. Only you can see these.</li>
   <li>For moderation: submitted text passes an automatic language filter, and reported content is reviewed by the developer, who may remove content or usernames, or ban abusive accounts. If several people report a review, its written comment may be hidden automatically until it&rsquo;s been checked. Its star rating stays.</li>
 </ul>
 
@@ -99,7 +99,7 @@
 
 <h2>Retention and deletion</h2>
 <p>Your content stays in the app until you or we remove it. You can edit your own review at any time.</p>
-<p>To delete your profile, open <strong>Profile</strong> in the app and tap <strong>Delete My Profile</strong>. This permanently deletes your anonymous ID, username, answers about bathrooms, and any reports you sent, along with your favorites and other data on your phone. You choose what happens to your written comments:</p>
+<p>To delete your profile, open <strong>Profile</strong> in the app and tap <strong>Delete My Profile</strong>. This permanently deletes your anonymous ID, username, avatar, answers about bathrooms, and any reports you sent, along with your favorites and other data on your phone. You choose what happens to your written comments:</p>
 <ul>
   <li><strong>Delete them,</strong> or</li>
   <li><strong>Leave them up as &ldquo;Anonymous,&rdquo;</strong> with nothing linking them to you or to each other.</li>
