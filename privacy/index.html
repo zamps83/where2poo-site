@@ -45,11 +45,11 @@
      border-radius: 999px;">← Back to where2poo</a>
 </p>
   
-<p>where2poo (&ldquo;the app,&rdquo; &ldquo;we&rdquo;) helps you find the best bathroom nearby. This policy explains what information the app handles and what happens to it. We&rsquo;ve kept it short because, honestly, there isn&rsquo;t much to tell: the app has no sign-up, never asks for your real name or email, shows no ads, and doesn&rsquo;t sell your information to anyone.</p>
+<p>where2poo (&ldquo;the app,&rdquo; &ldquo;we&rdquo;) helps you find the best bathroom nearby. This policy explains what information the app handles and what happens to it. We&rsquo;ve kept it short because, honestly, there isn&rsquo;t much to tell: signing in is optional, and the app never asks for your real name or email, shows no ads, and doesn&rsquo;t sell your information to anyone.</p>
 
 <h2>The short version</h2>
 <ul>
-  <li><strong>No sign-up.</strong> You never enter an email or password. A username is optional.</li>
+  <li><strong>No sign-up needed.</strong> You never enter an email or password. A username, and signing in with Apple to keep your profile on a new phone, are both optional.</li>
   <li><strong>Your location</strong> is used to find bathrooms near you &mdash; not to track you.</li>
   <li><strong>What you post is public.</strong> Bathroom pins, ratings, comments, and your username and avatar (if you choose them) are visible to all users.</li>
   <li><strong>You can delete your profile</strong> at any time, right in the app.</li>
@@ -65,7 +65,7 @@
 <p>You can choose a username. If you do, it&rsquo;s <strong>shown publicly on all of your reviews, including ones you wrote before choosing it</strong>. We store your current username, your most recent one, and how many times you&rsquo;ve changed it. You can go back to &ldquo;Anonymous&rdquo; at any time. You can also pick an avatar from the ones in the app, which is shown publicly on your reviews in the same way. Please don&rsquo;t use your real name if you&rsquo;d like to stay anonymous.</p>
 
 <h3>Location</h3>
-<p>With your permission, the app reads your device&rsquo;s location to center the map and ask our server one question: <em>&ldquo;which bathrooms are near these coordinates?&rdquo;</em> Your coordinates are used to answer that query and are <strong>not stored</strong> in our database. We keep no history of where you&rsquo;ve been. While the app is open, it keeps your position up to date so distances stay right.</p>
+<p>With your permission, the app reads your device&rsquo;s location to center the map and ask our server one question: <em>&ldquo;which bathrooms are near these coordinates?&rdquo;</em> Your coordinates are used to answer that query and are <strong>not stored</strong> in our database. We don&rsquo;t track where you go. The one exception is bathrooms you mark as used, and only if you choose to sign in (see below). While the app is open, it keeps your position up to date so distances stay right.</p>
 <p>When you mark a bathroom as used, the app checks that you&rsquo;re there. That check happens on your phone, and your position isn&rsquo;t sent to us for it. If you decline location access, you can still browse the map, but features that depend on where you are won&rsquo;t work.</p>
 
 <h3>Content you submit</h3>
@@ -74,8 +74,18 @@
 <p>If you report a bathroom, a review, or a username, the report is stored with your anonymous ID. Other users can&rsquo;t see it. The developer gets an email alert with the reason and, for bathrooms and reviews, the bathroom&rsquo;s name. The alert doesn&rsquo;t include who sent the report, any username, or what was written.</p>
 <p>Please don&rsquo;t put personal information in bathroom names or review comments.</p>
 
-<h3>Kept only on your phone</h3>
-<p>Your favorites, which bathrooms you&rsquo;ve marked as used and when, which of them you picked from &ldquo;Gotta go now!&rdquo;, the people you&rsquo;ve hidden, and your app preferences are stored <strong>only on your device</strong>. They&rsquo;re never sent to us, and deleting the app deletes them.</p>
+<h3>Kept only on your phone, unless you sign in</h3>
+<p>Your favorites, which bathrooms you&rsquo;ve marked as used and when, which of them you picked from &ldquo;Gotta go now!&rdquo;, the people you&rsquo;ve hidden, and your app preferences are stored <strong>only on your device</strong>. Unless you sign in, they&rsquo;re never sent to us, and deleting the app deletes them.</p>
+
+<h3>If you sign in with Apple (optional)</h3>
+<p>Signing in lets you get your profile back on a new phone. If you do:</p>
+<ul>
+  <li>Apple gives us an ID that stands for your Apple Account in this app. We don&rsquo;t ask Apple for your name or email address.</li>
+  <li>We save a copy of the information listed just above to our database, linked to your profile. This includes <strong>which bathrooms you&rsquo;ve marked as used and when</strong>, including ones from before you signed in, along with your achievements.</li>
+  <li>We use it to restore your profile on another phone and to show you your own history, such as a yearly recap. Other users can&rsquo;t see it, and we don&rsquo;t sell or share it.</li>
+  <li>If you sign in on a phone where you already posted something, those posts are added to your profile.</li>
+</ul>
+<p>Signing out leaves the saved copy in place so you can come back to it. Deleting your profile erases it.</p>
 
 <h3>What we don&rsquo;t collect</h3>
 <p>No contacts, photos, microphone, camera, health data, advertising identifiers, or usage analytics. The app asks for exactly one iOS permission: location, while using the app.</p>
@@ -90,6 +100,7 @@
 
 <h2>Where the data lives</h2>
 <p>Our database and authentication are hosted by <strong>Supabase</strong> (our data processor), with industry-standard encryption in transit. Access rules in the database itself (row-level security) ensure users can only write their own content. As with any online service, its servers receive your IP address when the app connects, and may keep it in technical logs.</p>
+<p>If you sign in, <strong>Apple</strong> handles the sign-in under its own privacy policy.</p>
 <p>Report alerts to the developer are sent through <strong>Resend</strong>, an email service. They contain only what&rsquo;s described above.</p>
 <p>Maps are rendered by <strong>Apple Maps</strong>; your map interactions are handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s privacy policy</a>. If you ask for directions, the app opens Apple Maps with the bathroom&rsquo;s location.</p>
 <p>Preloaded bathroom locations come from public datasets &mdash; &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL) and <a href="https://www.refugerestrooms.org/">Refuge Restrooms</a> &mdash; which describe public places, not people.</p>
@@ -99,14 +110,14 @@
 
 <h2>Retention and deletion</h2>
 <p>Your content stays in the app until you or we remove it. You can edit your own review at any time.</p>
-<p>To delete your profile, open <strong>Profile</strong> in the app and tap <strong>Delete My Profile</strong>. This permanently deletes your anonymous ID, username, avatar, answers about bathrooms, and any reports you sent, along with your favorites and other data on your phone. You choose what happens to your written comments:</p>
+<p>To delete your profile, open <strong>Profile</strong> in the app and tap <strong>Delete My Profile</strong>. This permanently deletes your anonymous ID, username, avatar, answers about bathrooms, and any reports you sent, along with your favorites and other data on your phone and, if you signed in, the copy saved to your account. If you signed in, we also ask Apple to cancel the app&rsquo;s access. You choose what happens to your written comments:</p>
 <ul>
   <li><strong>Delete them,</strong> or</li>
   <li><strong>Leave them up as &ldquo;Anonymous,&rdquo;</strong> with nothing linking them to you or to each other.</li>
 </ul>
 <p>Your star ratings stay as &ldquo;Anonymous&rdquo; either way (reviews we&rsquo;ve removed are deleted completely). Comments hidden by moderation are always deleted. Bathrooms you added stay on the map with no link to you. Once your profile is deleted, we can&rsquo;t tell which ratings, comments, or bathrooms were yours, so please remove anything personal from your comments first.</p>
 <p>If someone reported your username, we may keep that report, including the name, so that names we&rsquo;ve removed can&rsquo;t be used again. Backup copies of the database may also hold deleted information until those copies are deleted.</p>
-<p>Deleting the app without deleting your profile removes what&rsquo;s stored on your phone, but not what you posted. If you&rsquo;ve lost access to your profile, email <strong>contact@where2poo.app</strong> and describe the content you&rsquo;d like removed, and we&rsquo;ll do our best to help.</p>
+<p>Deleting the app without deleting your profile removes what&rsquo;s stored on your phone, but not what you posted. If you signed in, sign in again to get back to your profile and delete it. If you&rsquo;ve lost access to it, email <strong>contact@where2poo.app</strong> and describe the content you&rsquo;d like removed, and we&rsquo;ll do our best to help.</p>
 
 <h2>Children</h2>
 <p>where2poo is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
